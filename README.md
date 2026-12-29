@@ -20,17 +20,19 @@
 
 ## 安装
 
-### 从 npm / DSH 插件市场（推荐）
+### GitHub Release 预构建包（推荐）
 
-发布到 npm 后，包名为 **`nxmcd-skill`**。在 DSH 的插件管理或 dsh-market 中搜索 **NXMCD** / `nxmcd-skill` 安装即可。
-
-也可以让 DSH 的插件管理器按包名安装：
+本版本未发布到 npm；预构建包见 [NXMCD v1.0.0](https://github.com/2060714395-pixel/nxmcd-skill/releases/tag/v1.0.0)，tarball 直接地址：
 
 ```text
-plugin_manager install_bundle target=nxmcd-skill
+https://github.com/2060714395-pixel/nxmcd-skill/releases/download/v1.0.0/nxmcd-skill-1.0.0.tgz
 ```
 
-### 本地目录安装
+在 dsh-market / DSH 的插件安装入口选择该 tarball，或把下载好的 `.tgz` 交给 DSH 助手，以该 bundle 包安装。v1.0.0 的 SHA-256 和文件大小以 Release 资产页为准。
+
+### 仓库 / 本地目录安装
+
+可直接把仓库作为 DSH bundle 来源，或把仓库目录交给 DSH：
 
 ```text
 plugin_manager install_bundle target=<仓库绝对路径>\nxmcd-skill
