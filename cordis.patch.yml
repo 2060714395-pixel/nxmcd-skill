@@ -1,0 +1,4 @@
+- insert:
+    - id: nxmcd-skill
+      name: nxmcd-skill
+      config: {}

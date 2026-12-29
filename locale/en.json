@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "NXMCD",
+    "description": "NX Mechatronics Concept Designer field guide: rigid bodies, collision bodies, motion joints, signals, simulation sequences, C# RuntimeBehavior and verified NXOpen automation workflows."
+  }
+}

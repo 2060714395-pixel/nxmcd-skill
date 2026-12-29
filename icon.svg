@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="NXMCD robot arm">
+  <g fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 29.5h11"/>
+    <path d="M14 29.5V21l9.2-8.1"/>
+    <path d="M23.2 12.9l4.6-3.4"/>
+    <rect x="21.4" y="7.2" width="6.6" height="6.1" rx="1.4" transform="rotate(-28 24.7 10.25)"/>
+  </g>
+  <circle cx="14" cy="21" r="2.25" fill="#F59E0B"/>
+  <circle cx="23.2" cy="12.9" r="1.9" fill="#2563EB"/>
+  <circle cx="9.5" cy="29.5" r="1.8" fill="#2563EB"/>
+</svg>

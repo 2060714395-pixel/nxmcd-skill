@@ -1,0 +1,48 @@
+{
+  "name": "nxmcd-skill",
+  "version": "1.0.0",
+  "description": "NXMCD — NX 机电概念设计（MCD）实战技能：刚体、碰撞体、运动副、信号、仿真序列与 RuntimeBehavior。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2060714395-pixel/nxmcd-skill.git"
+  },
+  "homepage": "https://github.com/2060714395-pixel/nxmcd-skill#readme",
+  "bugs": {
+    "url": "https://github.com/2060714395-pixel/nxmcd-skill/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "LICENSE",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "siemens-nx",
+    "nx-mcd",
+    "mechatronics",
+    "nxopen"
+  ]
+}
