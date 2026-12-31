@@ -2,7 +2,7 @@
 
 [![DeepSeek Harness skill plugin](https://img.shields.io/badge/DeepSeek%20Harness-skill%20plugin-2563eb)](https://github.com/2060714395-pixel/nxmcd-skill)
 
-把一次真实的 NX 2406 五站建模项目里跑通过的 **NX 机电概念设计（MCD）** 经验，做成 DeepSeek Harness 的可复用 Skill 插件：
+把一次真实的 NX 2406 项目里跑通过的 **NX 机电概念设计（MCD）** 经验，做成 DeepSeek Harness 的可复用 Skill 插件：
 
 > **建刚体、碰撞体、运动副、位置控制、信号、仿真序列，以及用 C# RuntimeBehavior 做闭环运动控制。**
 
